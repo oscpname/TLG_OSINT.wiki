@@ -4,9 +4,14 @@ https://www.youtube.com/watch?v=IZWhwRf12Hs
 * use proxy 
 * python script
 
-**DE-ANON**  
+**DE-ANON. from USERNAME to PHONE**  
 * Check if phone numbers are connected to Telegram accounts: https://github.com/bellingcat/telegram-phone-number-checker  
-* 
+* Using Telethon lib >  (ImportContactsRequest): https://github.com/swagkarna/Telegram_User_Number_Finder/blob/master/TG_User_Finder.py
+* Using Bruteforce phone numbers > ??  
+* Phish bot for de-anon: https://telegra.ph/Sozdaem-bota-dlya-deanonimizacii-04-26
+* Search username in other sources: https://github.com/soxoj/maigret
+* Search username in TLG (comprehensive OSINT): https://github.com/sockysec/Telerecon.git
+
 
 
 
