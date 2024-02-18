@@ -11,6 +11,9 @@ https://www.youtube.com/watch?v=IZWhwRf12Hs
 * Phish bot for de-anon: https://telegra.ph/Sozdaem-bota-dlya-deanonimizacii-04-26
 * Search username in other sources: https://github.com/soxoj/maigret
 * Search username in TLG (comprehensive OSINT): https://github.com/sockysec/Telerecon.git
+* Other methods: https://medium.com/@ibederov_en/active-methods-for-identifying-telegram-users-in-osint-9619d3f3538e
+
+
 
 
 
