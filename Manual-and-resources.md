@@ -14,6 +14,7 @@ https://www.youtube.com/watch?v=IZWhwRf12Hs
 * Other methods: https://medium.com/@ibederov_en/active-methods-for-identifying-telegram-users-in-osint-9619d3f3538e
 
 user parameters: https://tl.telethon.dev/constructors/user.html
+passing args to some scripts: https://stackoverflow.com/questions/14392525/passing-arguments-to-an-interactive-program-non-interactively
 
 
 
