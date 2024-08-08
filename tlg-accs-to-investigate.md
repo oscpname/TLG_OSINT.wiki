@@ -7,8 +7,8 @@ Some interesting accounts
 |3|polina0polina0| Polina|-| selfpromoted, disappeared   |+|-|
 |4|anastassiabb| Anastasia|-|    |+|-|
 |5|mariinkaa| Marina|-|    |-|-|
-|6|LadyK555| Katya|-|real video    |+|?|
-|7|NaStaaschan| Nastya|-|real video    |-|-|
+|6|LadyK555| Katya|-|real video    |+|collection|
+|7|NaStaaschan| Nastya|-|real video    |-|target|
 |8|??| Alina|-|some videos    |+|-|
 |9|uu_323| Olya|-|strange, self delete chat    |-|-|
 |10|zefirkasweetie| ?|-|Poltava, self delete chat    |-|-|
