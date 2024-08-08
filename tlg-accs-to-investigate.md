@@ -19,3 +19,4 @@ Some interesting accounts
 |15|anastasiaaa234| Anastasia|-|pafos|-|target|
 |16|vredviktor| ?|-|disapperead after foto|-|-|
 |17|aln0808| Alina|-|knew about BG from the start|-|target|
+|18|katenumberone2002| Katya|-|fraud|+|target|
