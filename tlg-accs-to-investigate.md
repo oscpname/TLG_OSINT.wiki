@@ -11,3 +11,4 @@ Some interesting accounts
 |7|NaStaaschan| Nastya|-|real video    |-|
 |8|??| Alina|-|some videos    |+|
 |9|uu_323| Olya|-|strange, self delete chat    |-|
+|10|zefirkasweetie| ?|-|Poltava, self delete chat    |-|
