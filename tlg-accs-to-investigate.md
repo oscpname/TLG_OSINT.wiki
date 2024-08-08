@@ -22,3 +22,4 @@ Some interesting accounts
 |18|katenumberone2002| Katya|-|fraud|+|target|
 |19|n_n5678| Anastasia|-|pafos|+|target|
 |20|chvnst| Alexandra|-|disappeared|+|-|
+|21|vimtik| Ksusha|-|pafos, disappeared|-|target|
