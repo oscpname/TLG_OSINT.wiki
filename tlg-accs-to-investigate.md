@@ -23,3 +23,4 @@ Some interesting accounts
 |19|n_n5678| Anastasia|-|pafos|+|target|
 |20|chvnst| Alexandra|-|disappeared|+|-|
 |21|vimtik| Ksusha|-|pafos, disappeared|-|target|
+|22|eliza1896| Elizaveta|-|selfpromoted, fraud?|-|-|
