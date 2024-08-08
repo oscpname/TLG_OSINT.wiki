@@ -1,14 +1,14 @@
 Some interesting accounts
 ---------------------------
 |#| TLG| Nick|Real name| Comments      |card|interest|
-|---| -------- | ------------ |--| -------------------------------------------------- |-----------------------------------|
-|1| lispoa| Alica|-| some videos      ||
-|2|alennaann | Alena|-|selfpromoted, disappered after BG       ||
-|3|polina0polina0| Polina|-| selfpromoted, disappeared   |+|
-|4|anastassiabb| Anastasia|-|    |+|
-|5|mariinkaa| Marina|-|    |-|
+|---| -------- | ------------ |--| -------------------------------------------------- |-----------------------------------|-|
+|1| lispoa| Alica|-| some videos      ||-|
+|2|alennaann | Alena|-|selfpromoted, disappered after BG       ||-|
+|3|polina0polina0| Polina|-| selfpromoted, disappeared   |+|-|
+|4|anastassiabb| Anastasia|-|    |+|-|
+|5|mariinkaa| Marina|-|    |-|-|
 |6|LadyK555| Katya|-|real video    |+|?|
-|7|NaStaaschan| Nastya|-|real video    |-|
-|8|??| Alina|-|some videos    |+|
-|9|uu_323| Olya|-|strange, self delete chat    |-|
-|10|zefirkasweetie| ?|-|Poltava, self delete chat    |-|
+|7|NaStaaschan| Nastya|-|real video    |-|-|
+|8|??| Alina|-|some videos    |+|-|
+|9|uu_323| Olya|-|strange, self delete chat    |-|-|
+|10|zefirkasweetie| ?|-|Poltava, self delete chat    |-|-|
