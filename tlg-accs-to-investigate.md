@@ -12,3 +12,4 @@ Some interesting accounts
 |8|??| Alina|-|some videos    |+|-|
 |9|uu_323| Olya|-|strange, self delete chat    |-|-|
 |10|zefirkasweetie| ?|-|Poltava, self delete chat    |-|-|
+|11|kotikmyyyyrrrrr| Katya|-|Star    |-|collection|
